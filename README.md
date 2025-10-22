@@ -121,10 +121,3 @@ ORDER BY count DESC;
 
 See `examples/analyze_taxi_data.ipynb` for more analysis examples and visualizations.
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit changes
-4. Push to the branch
-5. Create a Pull Request
